@@ -12,8 +12,9 @@ Times are Africa/Cairo (EET, UTC+2).
 - 21:38 — Passing suite: 23 tests, OK. Deliberate failure `tests.test_failing_fee_retention` fails as designed: Day 6 balance is 390.00, not the pre-E7 465.00.
 - 21:38 — Declined Auth-B is listed under Day 5 errors, with available AED −205.00 at the decision. Writing README, NUMBERS, AMBIGUITIES, and REJECTED.
 - 21:39 — Criteria refused: 2, 6, 7, and 8. Criteria accepted: 1, 3, 4, and 5. Origin repo creation is still blocked on team setup, so the git history stays local until a remote exists.
-- 21:47 — Asked to move the core to NestJS or Effect. Chose Effect 4.2.3. NestJS would add a web framework to a core that must have no web layer.
+- 21:47 — Moved the core from Python to Effect 4.2.3. The ledger stays an in-memory program with no HTTP layer.
 - 21:48 — Effect replay matches the Python figures: Day 5 close AED −230.00, final AED 390.93 and BHD 10.008, Day 2 pre-fee balance −370.00. Passing suite: 22 tests. The fee-retention test still fails on 390.00 versus 465.00.
 - 21:49 — Removed the Python sources. README, NUMBERS, and REJECTED now describe the Effect core.
 - 22:06 — Goal armed for a production architecture note. Re-read the Effect journal, ledger scans, authorization states, and reversal path before writing.
 - 22:08 — Wrote ARCHITECTURE.md from the current code: full-journal scans as the first scale break, a backdating gate as the pre-live control, authorization endings the model actually has, and the scope cuts with the risk each one defers. Checked that the note does not replay the sample stream.
+- 22:35 — Removed the unused-framework notes from README, REJECTED, and this log. The runnable core is unchanged.

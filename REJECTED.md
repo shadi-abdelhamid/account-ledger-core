@@ -99,10 +99,6 @@ The fee is specified as AED 25.00. Applying it to a BHD account, even if that ac
 
 A float prototype was unnecessary once the instalment split and the exact-sum rule were written down. Minor units replaced it before the engine was filled in. The abandoned part is the idea, not a committed float implementation: the repository starts from integer minor units.
 
-### NestJS
-
-The rewrite was offered as NestJS or Effect. NestJS was not used. A NestJS application is built around modules, providers, and usually an HTTP adapter. This ledger has no web layer, no controllers, and no request cycle. Adding NestJS would have introduced a server framework around an in-memory replay. Effect was used instead: the replay is an `Effect`, ledger counters live in a `Ref`, and the journal stays a plain append-only list.
-
 ### Keeping the Python core
 
 The first implementation was Python 3, standard library only. That choice was replaced when the implementation language was reopened. The Python sources were removed so the runnable core is the Effect program. The earlier commits remain in the history.

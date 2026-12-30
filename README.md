@@ -7,7 +7,7 @@ Append-only ledger for two accounts over a six-day window. No web layer, no pers
 
 The replay walks the event stream in the order given in the brief, closes each day, capitalizes interest at the end of Day 6, and prints closing balances, fee assessments, authorization states, and errors.
 
-NestJS was not used. It is a web framework, and this core has no HTTP layer. Effect fits an in-memory program: the ledger state lives in a `Ref`, domain rejections are recorded and the stream continues, and invariant failures are typed `LedgerInvariant` errors.
+The replay is an Effect program: ledger state lives in a `Ref`, domain rejections are recorded and the stream continues, and invariant failures are typed `LedgerInvariant` errors.
 
 ## Run
 
