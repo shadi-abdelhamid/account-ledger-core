@@ -1,0 +1,21 @@
+{
+  "name": "account-ledger-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "In-memory append-only account ledger core, implemented with Effect.",
+  "scripts": {
+    "replay": "tsx src/main.ts",
+    "test": "tsx --test test/money.test.ts test/ledger.test.ts test/replay.test.ts",
+    "test:failing": "tsx --test test/failing-fee-retention.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "effect": "4.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  }
+}
